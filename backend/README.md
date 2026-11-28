@@ -54,11 +54,11 @@ Cấu hình nằm trong [`render.yaml`](../render.yaml) ở gốc repo (Render B
 1. Render Dashboard → **New → Blueprint** → chọn repo này → Render đọc `render.yaml`.
 2. Điền các biến được hỏi:
    - `DATABASE_URL`: chuỗi kết nối Neon của CSDL chung (lấy từ người phụ trách backend, **không** ghi vào repo).
-   - `CORS_ORIGIN`: địa chỉ Vercel của frontend, nhiều địa chỉ ngăn cách bằng dấu phẩy; `*` thay cho một đoạn tên miền để mở cho bản preview, ví dụ `https://bia-hoi.vercel.app,https://bia-hoi-*.vercel.app`.
+   - `CORS_ORIGIN`: địa chỉ Vercel của frontend, nhiều địa chỉ ngăn cách bằng dấu phẩy; `*` thay cho một đoạn tên miền để mở cho bản preview, ví dụ `https://quan-ly-quay-bia-nhom-7.vercel.app,https://quan-ly-quay-bia-nhom-7-*.vercel.app,http://localhost:5173`.
    - `VIETQR_ACCOUNT`: số tài khoản nhận chuyển khoản.
    - `JWT_SECRET` do Render tự sinh.
 3. Mỗi lần build Render chạy `npm ci --include=dev && npm run build && npx prisma migrate deploy` (gói Free không có pre-deploy nên migration nằm trong build), rồi `npm start`.
-4. Kiểm tra: `GET https://<tên-dịch-vụ>.onrender.com/health` → `{"ok":true}` (có kiểm tra kết nối CSDL; lỗi CSDL trả `503`). API ở `https://<tên-dịch-vụ>.onrender.com/api`; frontend đặt `VITE_API_URL` bằng địa chỉ này.
+4. Kiểm tra: `GET https://<tên-dịch-vụ>.onrender.com/health` → `{"ok":true}` (có kiểm tra kết nối CSDL; lỗi CSDL trả `503`). API ở `https://<tên-dịch-vụ>.onrender.com/api`; frontend đặt `VITE_API_BASE_URL` bằng địa chỉ này (biến môi trường trên Vercel).
 
 Lưu ý:
 

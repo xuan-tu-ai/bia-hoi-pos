@@ -28,7 +28,7 @@ services:
       - key: JWT_EXPIRES_IN
         value: 12h
       - key: CORS_ORIGIN
-        sync: false # vd https://bia-hoi.vercel.app,https://bia-hoi-*.vercel.app
+        sync: false # vd https://quan-ly-quay-bia-nhom-7.vercel.app,https://quan-ly-quay-bia-nhom-7-*.vercel.app
       - key: VIETQR_BANK
         value: MB
       - key: VIETQR_ACCOUNT
