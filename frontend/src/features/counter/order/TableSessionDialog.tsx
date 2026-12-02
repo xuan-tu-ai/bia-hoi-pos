@@ -45,8 +45,8 @@ interface TableSessionDialogProps {
   ) => Promise<KitchenTicket[] | null>;
   onProvisional: () => Promise<ProvisionalBill | null>;
   onPayment: () => void;
-  onMoveMerge: (targetTableId: number, merge: boolean) => Promise<void>;
-  onAdjustment: (adjustment: OrderAdjustment) => Promise<void>;
+  onMoveMerge: (targetTableId: number, merge: boolean) => Promise<boolean>;
+  onAdjustment: (adjustment: OrderAdjustment) => Promise<boolean>;
 }
 
 const money = formatMoney;
@@ -434,8 +434,7 @@ export function TableSessionDialog({
           tables={tables}
           onClose={() => setSessionAction('')}
           onSubmit={async (targetTableId, merge) => {
-            await onMoveMerge(targetTableId, merge);
-            setSessionAction('');
+            if (await onMoveMerge(targetTableId, merge)) setSessionAction('');
           }}
         />
       )}
@@ -445,8 +444,7 @@ export function TableSessionDialog({
           user={user}
           onClose={() => setSessionAction('')}
           onSubmit={async (adjustment) => {
-            await onAdjustment(adjustment);
-            setSessionAction('');
+            if (await onAdjustment(adjustment)) setSessionAction('');
           }}
         />
       )}

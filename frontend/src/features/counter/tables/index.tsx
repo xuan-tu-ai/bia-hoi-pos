@@ -205,27 +205,31 @@ export function DashboardPage() {
     }
   };
 
-  const handleMoveMerge = async (targetTableId: number, merge: boolean) => {
-    if (selectedTabId === null) return;
+  const handleMoveMerge = async (targetTableId: number, merge: boolean): Promise<boolean> => {
+    if (selectedTabId === null) return false;
     try {
       await moveTable(selectedTabId, targetTableId, merge);
       await refreshPos();
       setSelectedTabId(null);
       setSelectedTab(null);
       setToast(merge ? 'Đã gộp phiên bàn.' : 'Đã chuyển bàn.');
+      return true;
     } catch (error) {
       setToast(error instanceof Error ? error.message : 'Không thể chuyển hoặc gộp bàn.');
+      return false;
     }
   };
 
-  const handleAdjustment = async (adjustment: OrderAdjustment) => {
-    if (selectedTabId === null) return;
+  const handleAdjustment = async (adjustment: OrderAdjustment): Promise<boolean> => {
+    if (selectedTabId === null) return false;
     try {
       await adjustOrderLine(adjustment);
       await Promise.all([refreshPos(), loadSelectedTab(selectedTabId)]);
       setToast(adjustment.action === 'void' ? 'Đã ghi nhận hủy món.' : 'Đã ghi nhận giảm giá.');
+      return true;
     } catch (error) {
       setToast(error instanceof Error ? error.message : 'Không thể điều chỉnh món.');
+      return false;
     }
   };
 
