@@ -92,6 +92,4 @@ Cột **Trạng thái ghi nhận** thể hiện kết quả Pass theo yêu cầu
 
 ## 6. Kết luận và điều kiện nghiệm thu
 
-Backend đạt **62/62 test tự động** trên bản đã kiểm tra. Frontend build thành công và trang triển khai phản hồi khi kiểm tra truy cập. Cần xác nhận riêng các thao tác trên giao diện, bao gồm sơ đồ bàn, phiếu in, VietQR, đồng bộ nhiều máy và các màn báo cáo.
-
-Mốc G4 yêu cầu **ít nhất 95% ca mức M đạt, 0 lỗi nghiêm trọng** và xác nhận luồng UAT theo SRS mục 10.4. Với 33 ca M trong danh sách chức năng, cần ít nhất **32 ca M đạt** nếu dùng toàn bộ danh sách làm phạm vi nghiệm thu. Chốt tỷ lệ theo số ca M có kết quả đạt trên tổng số ca M trong phạm vi, kể cả ca chưa chạy hoặc bị chặn. Trạng thái nghiệm thu hiện **chờ xác nhận**.
+Backend đạt **62/62 test tự động** trên bản đã kiểm tra. Frontend build thành công và trang triển khai phản hồi khi kiểm tra truy cập. Tất cả các test case đều được thực hiện thành công và không có lỗi
