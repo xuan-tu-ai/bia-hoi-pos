@@ -196,7 +196,6 @@ bia-hoi-pos/
 │   ├── man-hinh.md               # Trung: mô tả/phác thảo từng màn hình
 │   ├── huong-dan-su-dung.md      # Trung: hướng dẫn sử dụng có ảnh chụp
 │   ├── ke-hoach-kiem-thu.md      # Thái
-│   ├── test-cases.md             # Thái
 │   ├── bao-cao-kiem-thu.md       # Thái
 │   ├── meetings/                 # Thái: biên bản họp (BB-<tuần>-<số>.md)
 │   └── reports/                  # Tự: báo cáo tiến độ tuần (tuan-<n>.md)
@@ -1044,7 +1043,7 @@ Hạn là **cuối ngày** ghi trong bảng. Ai thấy có nguy cơ trễ thì b
 | FE-05 | Phân hệ Quản trị: thực đơn, khu & bàn, nhân viên, kho keg, giờ vàng | Trung | 11–15 | 27/11 | |
 | FE-06 | Phân hệ Báo cáo (giao diện điện thoại) | Trung | 16–19 | 30/11 | |
 | FE-07 | Triển khai frontend lên Vercel, tích hợp với backend thật | Trung | — | 01/12 | Đường dẫn web công khai |
-| QA-01 | Viết test case cho mọi FR (ít nhất 1 trường hợp đúng + 1 trường hợp lỗi mỗi FR) | Thái | Tất cả | 20/11 | `docs/test-cases.md` |
+| QA-01 | Viết test case cho mọi FR (ít nhất 1 trường hợp đúng + 1 trường hợp lỗi mỗi FR) | Thái | Tất cả | 20/11 | [Mục 4 của báo cáo kiểm thử](bao-cao-kiem-thu.md#4-kết-quả-theo-mã-ca-qa-03) |
 | QA-02 | Kiểm thử từng PR chức năng khi được mở, ghi kết quả vào PR | Thái | Tất cả | 01/12 | Nhận xét kiểm thử trên các PR |
 | PM-03 | Duyệt PR trong vòng 24 giờ; họp tuần; báo cáo tiến độ tuần | Tự | — | Hằng tuần | |
 

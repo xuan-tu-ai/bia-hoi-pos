@@ -277,7 +277,7 @@ Mỗi gói công việc có một mục theo mẫu sau. Dưới đây là các g
 | **Người chịu trách nhiệm** | Thái; Tự rà soát độ phủ so với SRS |
 | **Đầu vào / phụ thuộc trước** | 1.5.1 Kế hoạch kiểm thử; SRS đã duyệt |
 | **Phụ thuộc sau** | 1.5.3 Kiểm thử theo PR, 1.5.4 Kiểm thử hệ thống |
-| **Sản phẩm / tiêu chí hoàn thành** | `docs/test-cases.md`: mỗi FR có ≥ 1 TC luồng đúng và ≥ 1 TC luồng lỗi |
+| **Sản phẩm / tiêu chí hoàn thành** | [Mục 4 của báo cáo kiểm thử](bao-cao-kiem-thu.md#4-kết-quả-theo-mã-ca-qa-03): mỗi FR có ≥ 1 TC luồng đúng và ≥ 1 TC luồng lỗi |
 | **Ước lượng** | 7 ngày làm việc (12/11 – 20/11); 8 giờ công |
 
 ### 8. Tổ chức dự án & phân công
