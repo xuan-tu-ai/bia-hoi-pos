@@ -21,7 +21,7 @@ Xác minh hệ thống hỗ trợ quy trình từ mở bàn, gửi món đến t
 
 ## 3. Ma trận ca kiểm thử chức năng
 
-Xem [ma trận và ca kiểm thử chi tiết](test-cases.md).
+Xem [ma trận và ca kiểm thử chi tiết](bao-cao-kiem-thu.md#4-kết-quả-theo-mã-ca-qa-03).
 
 ## 4. Kiểm thử phi chức năng và toàn vẹn
 
